@@ -1,1 +1,1 @@
-###### copyrith 2023
+###### copyright 2023 github.com/lucioweb
