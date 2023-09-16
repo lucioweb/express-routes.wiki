@@ -1,4 +1,4 @@
-### Estrutura de uma requisição:
+# REQUEST:
 O request é a requisição HTTP enviada pelo cliente ao servidor e que deve conter um conjunto de informações, conforme detalhamento:
 
 <img width="400" alt="requestimg" src="https://github.com/lucioweb/express-routes/assets/101931121/6f149e70-3d91-4744-952f-0124662d18e6">
@@ -9,7 +9,7 @@ O request é a requisição HTTP enviada pelo cliente ao servidor e que deve con
 * Cabeçalho: Informações de controle enviada na requisição;
 * Corpo: dDados que serão enviados (carga útil).
 
-### Métodos HTTP
+### 2 - Métodos HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
 
 * GET - requisita algum recurso específico;
@@ -18,3 +18,6 @@ Vários métodos podem ser utilizados na requisição HTTP. Cada método indica 
 * PUT - substitui a entidade pelo corpo enviado;
 * PATCH - aplica modificações parciais a um recurso;
 * DELETE - remove um recurso específico.
+
+# RESPONSE
+O response é uma resposta a uma requisição enviada pelo servidor ao cliente e deve seguir um formato bem definido, conforme imagem abaixo.
