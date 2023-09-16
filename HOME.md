@@ -1,3 +1,13 @@
+#### MÉTODOS HTTP
+Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
+
+* GET - requisita algum recurso específico;
+* HEAD - idêntico ao GET, mas não retorna o corpo da resposta;
+* POST - envia uma entidade a um recurso específico;
+* PUT - substitui a entidade pelo corpo enviado;
+* PATCH - aplica modificações parciais a um recurso;
+* DELETE - remove um recurso específico.
+
 #### REQUEST:
 O request é a requisição HTTP enviada pelo cliente ao servidor e que deve conter um conjunto de informações, conforme detalhamento:
 
@@ -18,13 +28,3 @@ O response é uma resposta a uma requisição enviada pelo servidor ao cliente e
 * Response code : código de retorno que indica status da resposta;
 * Cabeçalho: informações de controle enviada na requisição;
 * Corpo: dados que serão enviados como resposta (carga útil)
-
-#### MÉTODOS HTTP
-Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
-
-* GET - requisita algum recurso específico;
-* HEAD - idêntico ao GET, mas não retorna o corpo da resposta;
-* POST - envia uma entidade a um recurso específico;
-* PUT - substitui a entidade pelo corpo enviado;
-* PATCH - aplica modificações parciais a um recurso;
-* DELETE - remove um recurso específico.
