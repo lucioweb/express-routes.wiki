@@ -41,6 +41,7 @@ Adicionando nodemon
 Como vimos anteriormente, o nodemon aumenta a produtividade do desenvolvimento, visto que recarrega o sistema sempre que uma mudança no código é feita. Para adicioná-lo ao projeto, execute os seguintes passos:
 
    $ npm install --save-dev nodemon
+
 Em seguida, edite o arquivo package.json para utilizar o nodemon:
 
     {
