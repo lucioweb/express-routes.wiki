@@ -1,5 +1,5 @@
-Nesta aula, iremos criar um primeiro servidor web com Node.js. Para isso, acompanhe a videoaula e o passo a passo abaixo documentado.
-Vamos iniciar o nosso projeto. Na pasta que deseja criar o projeto, execute o comando de inicialização do npm:
+#### INICIANDO COM NPM
+Na pasta que deseja criar o projeto, execute o comando de inicialização do npm:
 
     $ npm init
 Em seguida, será criado um arquivo package.json. Abra esse arquivo e crie o script de start, conforme exemplo abaixo:
