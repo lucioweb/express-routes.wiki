@@ -1,4 +1,3 @@
-#### MÉTODOS HTTP
 O protocolo [HTTP](https://www.w3.org/Protocols/) é um importante protocolo utilizado na internet para realizar comunicação entre dois programas. É um protocolo cliente-servidor, ou seja, cada ator da comunicação realiza um papel diferente.
 Entender a diferença desses dois papéis na comunicação é importante para compreender melhor o protocolo. 
 
@@ -7,6 +6,8 @@ Dito isso, o cliente pode ser entendido como a parte que inicia ativamente a com
 No caso do HTTP, a comunicação ocorre através de pares de mensagens chamadas de request e response. O cliente é o responsável por fazer solicitações (request), enquanto o servidor responde (response) cada solicitação realizada pelo cliente.
 
 Ao montar uma requisição, o cliente deve indicar explicitamente o endereço do recurso que deseja interagir. Esse endereçamento é feito através de uma URL, detalhada a seguir.
+
+#### MÉTODOS HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
 
 * GET - requisita algum recurso específico;
