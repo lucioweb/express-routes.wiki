@@ -53,5 +53,5 @@ Na resposta a uma requisição HTTP, há um campo importante chamado `response c
 * 1XX - resposta informativa indicada ao cliente;
 * 2XX - indica sucesso;
 * 3XX - indica ao cliente para redirecionar sua chamada ;
-* 4xx - indica erro na requisição por parte do cliente;
-* 5xx - indica erro no servidor ao tratar a requisição.
+* 4XX - indica erro na requisição por parte do cliente;
+* 5XX - indica erro no servidor ao tratar a requisição.
