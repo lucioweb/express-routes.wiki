@@ -14,6 +14,11 @@ O response é uma resposta a uma requisição enviada pelo servidor ao cliente e
 
 <img width="400" alt="response" src="https://github.com/lucioweb/express-routes/assets/101931121/625d1821-c28f-4c14-97a2-0a6217cd5e94">
 
+* Protocolo e versão : versão do protocolo HTTP a ser utilizado na comunicação;
+* Response code : código de retorno que indica status da resposta;
+* Cabeçalho: informações de controle enviada na requisição;
+* Corpo: dados que serão enviados como resposta (carga útil)
+
 #### MÉTODOS HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
 
