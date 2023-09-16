@@ -2,10 +2,10 @@ O protocolo [HTTP](https://www.w3.org/Protocols/) é um importante protocolo uti
 
 No caso do HTTP, a comunicação ocorre através de pares de mensagens chamadas de `request` e `response`. O cliente é o responsável por fazer solicitações (request), enquanto o servidor responde (response) cada solicitação realizada pelo cliente.
 
-Ao montar uma requisição, o cliente deve indicar explicitamente o endereço do recurso que deseja interagir. Esse endereçamento é feito através de uma URL, detalhada a seguir.
+Ao montar uma requisição, o cliente deve indicar explicitamente o endereço do recurso que deseja interagir. Esse endereçamento é feito através de um URL, detalhado a seguir.
 
 #### URL
-O [URL](https://pt.wikipedia.org/wiki/URL) - Uniform Resource Locator (Localizador Padrão de Recursos) é um padrão estabelecido que permite indicar o endereço de algum recurso no servidor. A URL possui o seguinte formato:
+O [URL](https://pt.wikipedia.org/wiki/URL) - Uniform Resource Locator (Localizador Padrão de Recursos) é um padrão estabelecido que permite indicar o endereço de algum recurso no servidor. O URL possui o seguinte formato:
 
 #### MÉTODOS HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
