@@ -21,18 +21,20 @@ O comando `npm init` criará na estrutura do projeto um arquivo de nome `package
 #### CRIANDO O ARQUIVO `index.js`
 Agora crie o arquivo Javascript `index.js` que conterá o código necessário à inicialização do servidor, que será o ponto de entrada do programa e que terá o seguinte conteúdo:
 
-    const http = require('http')
-
+    const http = require('http');
+ 
+    const hostname = '127.0.0.1';
+    const port = 3000;
+ 
     const server = http.createServer((req, res) => {
-    console.log(req.url)
-        res.writeHead(200, { 'Content-Type': "text/json" })
-        res.write(JSON.stringify({ msg: "Hello World!!" }))
-        res.end()
-    })
-
-    server.listen(8080, () => {
-    console.log('Servidor pronto na porta 8080!')
-    })
+      res.statusCode = 200;
+      res.setHeader('Content-Type', 'text/plain');
+      res.end('Hello World');
+    });
+ 
+    server.listen(port, hostname, () => {
+      console.log(`Server running at http://${hostname}:${port}/`);
+    });
 
 Nesse caso, o programa cria um servidor web na porta 8080 que responde qualquer requisição feita com sucesso. A biblioteca utilizada (http) é do próprio Node.js e por isso não é necessário instalar nenhum pacote adicional.
 Para executar o programa, digite:
