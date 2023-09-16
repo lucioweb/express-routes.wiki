@@ -9,7 +9,7 @@ O request é a requisição HTTP enviada pelo cliente ao servidor e que deve con
 * Cabeçalho: Informações de controle enviada na requisição;
 * Corpo: dDados que serão enviados (carga útil).
 
-Métodos HTTP
+### Métodos HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
 
 * GET - requisita algum recurso específico;
