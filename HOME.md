@@ -9,7 +9,7 @@ O request é a requisição HTTP enviada pelo cliente ao servidor e que deve con
 * Cabeçalho: Informações de controle enviada na requisição;
 * Corpo: dDados que serão enviados (carga útil).
 
-### 2 - Métodos HTTP
+# MÉTODOS HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
 
 * GET - requisita algum recurso específico;
@@ -21,3 +21,5 @@ Vários métodos podem ser utilizados na requisição HTTP. Cada método indica 
 
 # RESPONSE
 O response é uma resposta a uma requisição enviada pelo servidor ao cliente e deve seguir um formato bem definido, conforme imagem abaixo.
+
+<img width="400" alt="response" src="https://github.com/lucioweb/express-routes/assets/101931121/625d1821-c28f-4c14-97a2-0a6217cd5e94">
