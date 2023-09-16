@@ -11,7 +11,7 @@ Em seguida, será criado um arquivo package.json. Abra esse arquivo e crie o scr
       "description": "",
       "main": "index.js",
       "scripts": {
-      `"start": "node index.js"`
+      **"start": "node index.js"**
     },
       "author": "Gustavo",
       "license": "ISC",
