@@ -49,7 +49,7 @@ O nodemon é uma biblioteca para Node que aumenta a produtividade durante o dese
 
     $ npm install --save-dev nodemon
 
-Em seguida, edite o arquivo `package.json` para utilizar o nodemon: `"start": "nodemon --exec node index.js"`.
+Em seguida, edite o arquivo `package.json` e substitua `"start": "node app.js"` por `"start": "nodemon --exec node app.js"`.
 
     {
       "name": "aula03",
@@ -57,8 +57,12 @@ Em seguida, edite o arquivo `package.json` para utilizar o nodemon: `"start": "n
       "description": "",
       "main": "index.js",
       "scripts": {
-      "start": "nodemon --exec node index.js"
+      "start": "nodemon --exec node app.js"
     },
       "author": "Gustavo",
       "license": "ISC",
     }
+
+Agora, execute seu servidor web digitando no terminal: `npm run dev`. Visite `http://localhost:3000` e você verá uma mensagem dizendo "Hello World". Para executar o programa, digite:
+
+    $ npm run dev
