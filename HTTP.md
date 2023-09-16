@@ -8,6 +8,14 @@ Ao montar uma requisição, o cliente deve indicar explicitamente o endereço do
 O [URL](https://pt.wikipedia.org/wiki/URL) - Uniform Resource Locator (Localizador Padrão de Recursos) é um padrão estabelecido que permite indicar o endereço de algum recurso no servidor. O URL possui o seguinte formato:
 <img width="1311" alt="url" src="https://github.com/lucioweb/express-routes/assets/101931121/5383c74a-09c8-4fe5-9a3a-b5056c72be8e">
 
+1. A primeira parte do URL é conhecida como scheme e indica o protocolo a ser utilizado. 
+1. Em seguida, é indicado o endereço do host (servidor). 
+1. Após o host, é colocada a porta da comunicação indicada após o sinal de dois-pontos (:). 
+1. Depois, tem-se o path, que indica o caminho para o recurso. 
+1. Por fim, é possível indicar um conjunto de parâmetros ao servidor (após o caractere de "?"), sendo cada parâmetro separado pelo caractere "&".
+
+Além do URL, outras informações são importantes para montar uma requisição HTTP. As seções seguintes detalham os dados necessários para as requisições e respostas.
+
 #### MÉTODOS HTTP
 Vários métodos podem ser utilizados na requisição HTTP. Cada método indica uma função a ser executada no servidor. Veja as opções:
 
