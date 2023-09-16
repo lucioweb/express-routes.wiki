@@ -26,7 +26,7 @@ Vários métodos podem ser utilizados na requisição HTTP. Cada método indica 
 * PATCH - aplica modificações parciais a um recurso;
 * DELETE - remove um recurso específico.
 
-#### REQUEST:
+#### REQUEST
 O request é a requisição HTTP enviada pelo cliente ao servidor e que deve conter um conjunto de informações, conforme detalhamento:
 
 <img width="400" alt="requestimg" src="https://github.com/lucioweb/express-routes/assets/101931121/6f149e70-3d91-4744-952f-0124662d18e6">
