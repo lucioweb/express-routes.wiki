@@ -4,7 +4,7 @@ Na pasta que deseja criar o projeto, execute o comando de inicialização do npm
     $ npm init
 
 #### O `PACKAGE.JSON`
-Em seguida, será criado um arquivo package.json. Abra esse arquivo e crie o script de start, conforme exemplo abaixo:
+O comando `npm init` criará na estrutura do projeto um arquivo de nome `package.json`. Abra esse arquivo e acrescente o seguinte script: ` "start": "node index.js"`.
 
     {
       "name": "aula03",
