@@ -46,3 +46,12 @@ O response é uma resposta a uma requisição enviada pelo servidor ao cliente e
 * Response code : código de retorno que indica status da resposta;
 * Cabeçalho: informações de controle enviada na requisição;
 * Corpo: dados que serão enviados como resposta (carga útil)
+
+#### RESPONSE CODE
+Na resposta a uma requisição HTTP, há um campo importante chamado `response code` que indica o status da operação. Acompanhe os valores possíveis para esse campo:
+
+* 1XX - resposta informativa indicada ao cliente;
+* 2XX - indica sucesso;
+* 3XX - indica ao cliente para redirecionar sua chamada ;
+* 4xx - indica erro na requisição por parte do cliente;
+* 5xx - indica erro no servidor ao tratar a requisição.
