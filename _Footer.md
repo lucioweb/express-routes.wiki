@@ -1,1 +1,1 @@
-###### copyright 2023 github.com/lucioweb
+###### copyright &copy; 2023 github.com/lucioweb
