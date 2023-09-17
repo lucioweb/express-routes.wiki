@@ -3,8 +3,5 @@ Algumas tarefas comuns no desenvolvimento web não são suportadas diretamente p
 1. Escrever o código por conta própria; ou 
 1. Utilizar um [Web Frameworks](https://developer.mozilla.org/pt-BR/docs/Learn/Server-side/Express_Nodejs/Introduction#web_frameworks), como o Express.
 
->**Warning**
->De forma geral, entrevistadores, médico e dentista visualizam os dados uns dos outros, mas sem permissão para edição dos campos que não sejam os do(s) seu(s) grupo(s).
-
-> **Note**
-> <kbd>INDICADO</kbd> &ne; <kbd>APTO</kbd> &ne; <kbd>AROVADO</kbd> &ne; <kbd>CLASSIFICADO</kbd>
+> **Nota: **
+> Essa flexibilidade do Express é uma espada de dois gumes. Há pacotes de middleware para resolver quase qualquer problema ou requisito ao longo do desenvolvimento, mas utilizar os pacotes corretos para cada situação às vezes se torna um grande desafio. Não há "caminho certo" para estruturar um aplicativo. Muitos exemplos que você encontra na Internet não são bons ou mostram apenas uma pequena parte do que você precisa fazer para desenvolver uma aplicação web.
