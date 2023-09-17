@@ -5,3 +5,6 @@ Algumas tarefas comuns no desenvolvimento web não são suportadas diretamente p
 
 >**Warning**
 >De forma geral, entrevistadores, médico e dentista visualizam os dados uns dos outros, mas sem permissão para edição dos campos que não sejam os do(s) seu(s) grupo(s).
+
+> **Note**
+> <kbd>INDICADO</kbd> &ne; <kbd>APTO</kbd> &ne; <kbd>AROVADO</kbd> &ne; <kbd>CLASSIFICADO</kbd>
